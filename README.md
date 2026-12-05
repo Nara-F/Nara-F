@@ -13,9 +13,9 @@
 
 ### About Me
 
-I'm a second-year Computer Science undergraduate at Shanghai University, graduating in 2029. I work with **C and Modern C++** and use **Linux and Git** in my development workflow.
+I'm a second-year Computer Science undergraduate at Shanghai University, graduating in 2029.
 
-I'm currently learning **Python and CUDA C++**, with an interest in GPU computing, high-performance computing, and AI infrastructure.
+I'm currently learning and interested in GPU computing, high-performance computing, and AI infrastructure.
 
 > Interested in internship opportunities in GPU computing and AI infrastructure.
 
