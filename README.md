@@ -73,4 +73,4 @@ I'm currently learning and interested in GPU computing, high-performance computi
 
 For internship opportunities or technical conversations:
 
-**Email:** [zhang0702f@shu.edu.cn](mailto:zhang0702f@shu.edu.cn)
+**Email:** [zhang070228@gmail.com](mailto:zhang070228@gmail.com) [zhang0702f@shu.edu.cn](mailto:zhang0702f@shu.edu.cn)
