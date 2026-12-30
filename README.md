@@ -15,7 +15,7 @@ entry:
 
 learn:
   %interest = phi ptr [ @LLVM, %entry ], [ %next,     %learn ]
-  %next     = phi ptr [ @HPC, %entry ], [ %interest, %learn ]
+  %next     = phi ptr [ @HPC, %entry  ], [ %interest, %learn ]
   call void %interest()
   br label %learn
 }
