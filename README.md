@@ -7,7 +7,7 @@
 
 ```llvm
 declare void @LLVM()
-declare void @CUDA()
+declare void @HPC()
 
 define void @NaraF() {
 entry:
